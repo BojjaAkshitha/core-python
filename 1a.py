@@ -1,0 +1,10 @@
+a=10
+b=5
+c=2
+a+=(a*c)-(b-c)
+b-=(a&c)+(b|c)
+c*=(b^1)//(c^3)
+c>>=(a<<2)
+print(a)
+print(b)
+print(c)
